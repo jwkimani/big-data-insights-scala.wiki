@@ -38,12 +38,12 @@ val df = spark.read.avro("/spark-warehouse/product_avro_table/part-00000-3988802
 val df = spark.read.format("orc").load("/spark-warehouse/product_orc_table/part-00000-6c329148-858e-4742-81f4-b40760a34acf.snappy.orc")
 ```
 
-##get dataframe size
+## get dataframe size
 ```
 df.count
 ```
 
-##get dataframe schema
+## get dataframe schema
 ```
 df.schema
 ```
