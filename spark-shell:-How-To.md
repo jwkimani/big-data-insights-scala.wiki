@@ -1,4 +1,3 @@
-# spark-shell: How-To
 ## start spark shell session on a server
 
 ```
